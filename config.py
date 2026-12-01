@@ -16,6 +16,15 @@ load_dotenv(BASE_DIR / ".env")
 HF_TOKEN = os.getenv("HF_TOKEN", "")
 HF_MODEL_ID = os.getenv("HF_MODEL_ID", "")
 
+# LLM provider configuration
+LLM_PROVIDER = os.getenv("LLM_PROVIDER", "groq")
+
+GROQ_API_KEY = os.getenv("GROQ_API_KEY", "")
+
+GROQ_MODEL_ID = os.getenv(
+    "GROQ_MODEL_ID",
+    "openai/gpt-oss-20b"
+)
 
 # Embedding and reranking models
 EMBEDDING_MODEL = os.getenv(

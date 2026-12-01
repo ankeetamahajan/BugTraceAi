@@ -33,3 +33,5 @@ requests
 # Automated testing
 pytest
 httpx
+
+groq
