@@ -1,0 +1,78 @@
+
+[
+  {
+    "source": "FastAPI",
+    "relationship": "DEPENDS_ON",
+    "target": "Starlette"
+  },
+  {
+    "source": "FastAPI",
+    "relationship": "DEPENDS_ON",
+    "target": "Pydantic"
+  },
+  {
+    "source": "FastAPI",
+    "relationship": "REQUIRES",
+    "target": "Python"
+  },
+  {
+    "source": "LangChain",
+    "relationship": "REQUIRES",
+    "target": "Python"
+  },
+  {
+    "source": "BugTrace AI",
+    "relationship": "USES",
+    "target": "LangChain"
+  },
+  {
+    "source": "BugTrace AI",
+    "relationship": "USES",
+    "target": "LangGraph"
+  },
+  {
+    "source": "BugTrace AI",
+    "relationship": "USES",
+    "target": "ChromaDB"
+  },
+  {
+    "source": "BugTrace AI",
+    "relationship": "USES",
+    "target": "Hugging Face"
+  },
+  {
+    "source": "BugTrace Frontend",
+    "relationship": "CALLS",
+    "target": "BugTrace Backend"
+  },
+  {
+    "source": "BugTrace Frontend",
+    "relationship": "USES",
+    "target": "Streamlit"
+  },
+  {
+    "source": "BugTrace Backend",
+    "relationship": "USES",
+    "target": "FastAPI"
+  },
+  {
+    "source": "BugTrace Backend",
+    "relationship": "USES",
+    "target": "ChromaDB"
+  },
+  {
+    "source": "Embedding Service",
+    "relationship": "USES",
+    "target": "Sentence Transformers"
+  },
+  {
+    "source": "Retrieval Service",
+    "relationship": "DEPENDS_ON",
+    "target": "Embedding Service"
+  },
+  {
+    "source": "Retrieval Service",
+    "relationship": "USES",
+    "target": "ChromaDB"
+  }
+]

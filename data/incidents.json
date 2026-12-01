@@ -1,0 +1,145 @@
+
+[
+  {
+    "incident_id": "BUG-001",
+    "title": "FastAPI package missing inside Docker",
+    "language": "Python",
+    "framework": "FastAPI",
+    "environment": "Docker",
+    "category": "Dependency",
+    "error_type": "ModuleNotFoundError",
+    "severity": "High",
+    "error_message": "ModuleNotFoundError: No module named 'fastapi'",
+    "description": "The application works locally but fails inside Docker.",
+    "root_cause": "FastAPI may not be installed inside the container.",
+    "solution": "Add FastAPI to requirements.txt, install dependencies in the Dockerfile and rebuild the image.",
+    "verification": "Run python -c \"import fastapi\" inside the rebuilt container.",
+    "keywords": [
+      "fastapi",
+      "docker",
+      "missing package",
+      "requirements.txt",
+      "ModuleNotFoundError"
+    ],
+    "source_type": "synthetic_documentation_based",
+    "source_url": "https://docs.docker.com/compose/gettingstarted/"
+  },
+  {
+    "incident_id": "BUG-002",
+    "title": "Python dictionary key not found",
+    "language": "Python",
+    "framework": "Python",
+    "environment": "Local",
+    "category": "Data Access",
+    "error_type": "KeyError",
+    "severity": "Medium",
+    "error_message": "KeyError: 'username'",
+    "description": "The application accesses a dictionary key that does not exist.",
+    "root_cause": "The dictionary does not contain the username key.",
+    "solution": "Validate the required key or use dictionary.get() with an appropriate default.",
+    "verification": "Test with dictionaries containing and missing the username key.",
+    "keywords": [
+      "dictionary",
+      "KeyError",
+      "missing key",
+      "username"
+    ],
+    "source_type": "synthetic_documentation_based",
+    "source_url": "https://docs.python.org/3.12/library/exceptions.html#KeyError"
+  },
+  {
+    "incident_id": "BUG-003",
+    "title": "Python incompatible data types",
+    "language": "Python",
+    "framework": "Python",
+    "environment": "Local",
+    "category": "Data Type",
+    "error_type": "TypeError",
+    "severity": "Medium",
+    "error_message": "TypeError: can only concatenate str (not \"int\") to str",
+    "description": "The application attempts to concatenate a string and an integer.",
+    "root_cause": "The operation uses incompatible data types.",
+    "solution": "Convert the integer to a string for text concatenation or use appropriate numerical conversions.",
+    "verification": "Test the corrected operation with string and integer inputs.",
+    "keywords": [
+      "TypeError",
+      "string",
+      "integer",
+      "type conversion"
+    ],
+    "source_type": "synthetic_documentation_based",
+    "source_url": "https://docs.python.org/3.12/library/exceptions.html#TypeError"
+  },
+  {
+    "incident_id": "BUG-004",
+    "title": "FastAPI request validation failure",
+    "language": "Python",
+    "framework": "FastAPI",
+    "environment": "General",
+    "category": "API Validation",
+    "error_type": "HTTP422",
+    "severity": "Medium",
+    "error_message": "422 Unprocessable Entity",
+    "description": "FastAPI rejects a request containing invalid or missing input fields.",
+    "root_cause": "The request may not match the expected input schema.",
+    "solution": "Inspect the validation error details and correct the invalid or missing input.",
+    "verification": "Send a valid request and confirm the validation error no longer occurs.",
+    "keywords": [
+      "FastAPI",
+      "422",
+      "Pydantic",
+      "request validation",
+      "JSON schema"
+    ],
+    "source_type": "synthetic_documentation_based",
+    "source_url": "https://fastapi.tiangolo.com/tutorial/handling-errors/"
+  },
+  {
+    "incident_id": "BUG-005",
+    "title": "Python dependencies not installed during Docker build",
+    "language": "Python",
+    "framework": "Docker",
+    "environment": "Docker",
+    "category": "Dependency",
+    "error_type": "ModuleNotFoundError",
+    "severity": "High",
+    "error_message": "ModuleNotFoundError: No module named 'requests'",
+    "description": "A Python application cannot import a required library inside Docker.",
+    "root_cause": "The Docker build may have omitted dependency installation.",
+    "solution": "Add requests to requirements.txt and install dependencies during image creation.",
+    "verification": "Rebuild the image and verify that requests can be imported inside the container.",
+    "keywords": [
+      "Dockerfile",
+      "requirements.txt",
+      "pip install",
+      "requests",
+      "missing dependency"
+    ],
+    "source_type": "synthetic_documentation_based",
+    "source_url": "https://docs.docker.com/compose/gettingstarted/"
+  },
+  {
+    "incident_id": "BUG-006",
+    "title": "SQLite database is locked",
+    "language": "Python",
+    "framework": "SQLite",
+    "environment": "General",
+    "category": "Database",
+    "error_type": "OperationalError",
+    "severity": "High",
+    "error_message": "sqlite3.OperationalError: database is locked",
+    "description": "A database operation cannot proceed because of a conflicting lock.",
+    "root_cause": "Another database connection may be holding a conflicting transaction.",
+    "solution": "Keep transactions short, commit or roll back completed transactions and configure an appropriate busy timeout.",
+    "verification": "Repeat concurrent database operations and check for locking errors.",
+    "keywords": [
+      "SQLite",
+      "SQLITE_BUSY",
+      "database locked",
+      "transaction",
+      "concurrency"
+    ],
+    "source_type": "synthetic_documentation_based",
+    "source_url": "https://www.sqlite.org/rescode.html#busy"
+  }
+]

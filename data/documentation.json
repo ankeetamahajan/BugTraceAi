@@ -1,0 +1,139 @@
+
+[
+  {
+    "document_id": "DOC-001",
+    "title": "Python Import Errors",
+    "language": "Python",
+    "framework": "Python",
+    "environment": "General",
+    "category": "Dependency",
+    "content": "ModuleNotFoundError occurs when Python cannot locate an imported module. Common causes include missing packages, incorrect Python interpreters, inactive virtual environments and incorrect module paths. Check the active interpreter and verify package installation using python -m pip show.",
+    "keywords": [
+      "ModuleNotFoundError",
+      "ImportError",
+      "pip",
+      "virtual environment"
+    ],
+    "source_type": "documentation_summary",
+    "source_url": "https://docs.python.org/3.12/library/exceptions.html#ModuleNotFoundError"
+  },
+  {
+    "document_id": "DOC-002",
+    "title": "Python Virtual Environments",
+    "language": "Python",
+    "framework": "Python",
+    "environment": "Local",
+    "category": "Environment",
+    "content": "A virtual environment provides an isolated Python environment with its own installed packages. Different projects can maintain different dependencies. Verify the active Python interpreter before installing or importing libraries. Use python -m pip to install packages for the selected interpreter.",
+    "keywords": [
+      "venv",
+      "python interpreter",
+      "pip",
+      "PATH"
+    ],
+    "source_type": "documentation_summary",
+    "source_url": "https://docs.python.org/3.12/library/venv.html"
+  },
+  {
+    "document_id": "DOC-003",
+    "title": "Docker Python Dependency Installation",
+    "language": "Python",
+    "framework": "Docker",
+    "environment": "Docker",
+    "category": "Dependency",
+    "content": "Docker images have their own filesystem and software environment. Python dependencies required by an application must be installed inside the image. A Dockerfile can copy requirements.txt and install the packages using pip. Changes to dependencies generally require rebuilding the image.",
+    "keywords": [
+      "Dockerfile",
+      "requirements.txt",
+      "pip install",
+      "docker build"
+    ],
+    "source_type": "documentation_summary",
+    "source_url": "https://docs.docker.com/guides/python/containerize/"
+  },
+  {
+    "document_id": "DOC-004",
+    "title": "FastAPI Request Validation",
+    "language": "Python",
+    "framework": "FastAPI",
+    "environment": "General",
+    "category": "API Validation",
+    "content": "FastAPI uses type annotations and Pydantic models to validate request data. Missing required fields or incompatible data types can produce request validation errors. The response details help identify which input fields require correction.",
+    "keywords": [
+      "FastAPI",
+      "Pydantic",
+      "HTTP422",
+      "validation"
+    ],
+    "source_type": "documentation_summary",
+    "source_url": "https://fastapi.tiangolo.com/tutorial/body/"
+  },
+  {
+    "document_id": "DOC-005",
+    "title": "SQLite Database Locking",
+    "language": "Python",
+    "framework": "SQLite",
+    "environment": "General",
+    "category": "Database",
+    "content": "SQLite coordinates database access using locking mechanisms. Conflicting transactions may prevent an operation from proceeding. Applications should manage transactions carefully and handle SQLITE_BUSY appropriately. A suitable timeout may help with temporary contention.",
+    "keywords": [
+      "SQLite",
+      "database locked",
+      "SQLITE_BUSY",
+      "transaction"
+    ],
+    "source_type": "documentation_summary",
+    "source_url": "https://www.sqlite.org/rescode.html#busy"
+  },
+  {
+    "document_id": "DOC-006",
+    "title": "Python Dictionary Operations",
+    "language": "Python",
+    "framework": "Python",
+    "environment": "General",
+    "category": "Data Access",
+    "content": "Accessing a dictionary using a key that does not exist raises KeyError. Applications can check membership using the in operator or use the get method with an appropriate default value. Required keys should be validated rather than silently ignored.",
+    "keywords": [
+      "dictionary",
+      "KeyError",
+      "get",
+      "missing key"
+    ],
+    "source_type": "documentation_summary",
+    "source_url": "https://docs.python.org/3.12/library/stdtypes.html#mapping-types-dict"
+  },
+  {
+    "document_id": "DOC-007",
+    "title": "Python Type Errors",
+    "language": "Python",
+    "framework": "Python",
+    "environment": "General",
+    "category": "Data Type",
+    "content": "TypeError occurs when an operation or function receives an object of an inappropriate type. Developers should inspect input types and perform suitable conversions when needed. Conversions must preserve the intended meaning of the operation.",
+    "keywords": [
+      "TypeError",
+      "string",
+      "integer",
+      "type conversion"
+    ],
+    "source_type": "documentation_summary",
+    "source_url": "https://docs.python.org/3.12/library/exceptions.html#TypeError"
+  },
+  {
+    "document_id": "DOC-008",
+    "title": "FastAPI Installation",
+    "language": "Python",
+    "framework": "FastAPI",
+    "environment": "General",
+    "category": "Dependency",
+    "content": "FastAPI must be installed in the Python environment used to run the application. Install the appropriate FastAPI package and required server dependencies. Verify installation by importing fastapi using the intended interpreter.",
+    "keywords": [
+      "FastAPI",
+      "installation",
+      "uvicorn",
+      "pip"
+    ],
+    "source_type": "documentation_summary",
+    "source_url": "https://fastapi.tiangolo.com/"
+  }
+]
